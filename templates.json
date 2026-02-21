@@ -1,0 +1,90 @@
+{
+  "오픈ai-문서1": {
+    "name": "오픈ai-문서1",
+    "config": {
+      "splitter_type": "RecursiveCharacterTextSplitter",
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "separators": "\\n\\n,\\n, ,",
+      "embedding_type": "openai",
+      "embedding_model": "text-embedding-3-small",
+      "embedding_dimensions": 1536,
+      "vector_store_type": "chroma",
+      "search_type": "similarity",
+      "k": 1,
+      "score_threshold": 0.5,
+      "lambda_mult": 0.5,
+      "llm_model": "gpt-4o-mini",
+      "temperature": 0.7,
+      "max_tokens": 1000
+    },
+    "created_at": "2026-02-21T14:49:26.853581",
+    "description": ""
+  },
+  "오픈ai-문서5": {
+    "name": "오픈ai-문서5",
+    "config": {
+      "splitter_type": "RecursiveCharacterTextSplitter",
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "separators": "\\n\\n,\\n, ,",
+      "embedding_type": "openai",
+      "embedding_model": "text-embedding-3-small",
+      "embedding_dimensions": 1536,
+      "vector_store_type": "chroma",
+      "search_type": "similarity",
+      "k": 5,
+      "score_threshold": 0.5,
+      "lambda_mult": 0.5,
+      "llm_model": "gpt-4o-mini",
+      "temperature": 0.7,
+      "max_tokens": 1000
+    },
+    "created_at": "2026-02-21T14:43:57.683739",
+    "description": ""
+  },
+  "허깅페이스-문서5": {
+    "name": "허깅페이스-문서5",
+    "config": {
+      "splitter_type": "RecursiveCharacterTextSplitter",
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "separators": "\\n\\n,\\n, ,",
+      "embedding_type": "huggingface",
+      "embedding_model": "BAAI/bge-m3",
+      "embedding_dimensions": 1024,
+      "vector_store_type": "chroma",
+      "search_type": "similarity",
+      "k": 5,
+      "score_threshold": 0.5,
+      "lambda_mult": 0.5,
+      "llm_model": "gpt-4o-mini",
+      "temperature": 0.7,
+      "max_tokens": 1000
+    },
+    "created_at": "2026-02-21T15:04:02.912727",
+    "description": ""
+  },
+  "올라마-문서5": {
+    "name": "올라마-문서5",
+    "config": {
+      "splitter_type": "RecursiveCharacterTextSplitter",
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "separators": "\\n\\n,\\n, ,",
+      "embedding_type": "ollama",
+      "embedding_model": "bge-m3",
+      "embedding_dimensions": 1024,
+      "vector_store_type": "chroma",
+      "search_type": "similarity",
+      "k": 5,
+      "score_threshold": 0.5,
+      "lambda_mult": 0.5,
+      "llm_model": "gpt-4o-mini",
+      "temperature": 0.7,
+      "max_tokens": 1000
+    },
+    "created_at": "2026-02-21T15:05:49.274424",
+    "description": ""
+  }
+}
